@@ -12,4 +12,7 @@
 - [About Page Mockup](https://blackseacrab1.github.io/web-mockups/about-mockup/)  
   Страница "О нас" или простое портфолио. Полностью рабочая вёрстка.
 
+- [Bakery Landing Page](https://blackseacrab1.github.io/web-mockups/bakery/)
+  Сайт пекарни. Адаптивная верстка на чистом HTML/CSS/JS.
+
 Следи за обновлениями репозитория!
